@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shalini S - Full Stack Developer Portfolio</title>
+    <title>Shalini S - Senior Full Stack and Generative AI Engineer</title>
+    <meta name="description" content="Portfolio of Shalini S, senior full stack and generative AI engineer working with AWS, Amazon Bedrock, Node.js and React.">
     <style>
         * {
             margin: 0;
@@ -466,6 +467,60 @@
             color: var(--gray-400);
         }
 
+
+        /* Added: section notes, lists, case-study grid */
+        .section-note {
+            text-align: center;
+            color: var(--gray-600);
+            margin: -1.5rem auto 2rem;
+            max-width: 700px;
+        }
+
+        body.dark .section-note {
+            color: var(--gray-400);
+        }
+
+        .sub-title {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin: 0 0 1rem;
+        }
+
+        .cert-list {
+            list-style: none;
+        }
+
+        .cert-list li {
+            display: flex;
+            align-items: start;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .cert-list li::before {
+            content: "\2605";
+            color: var(--secondary-color);
+        }
+
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .cases-grid.cases-3 {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
         /* Mobile Responsive */
         @media (max-width: 768px) {
             .nav-links {
@@ -497,7 +552,8 @@
             }
 
             .skills-grid,
-            .projects-grid {
+            .projects-grid,
+            .cases-grid {
                 grid-template-columns: 1fr;
             }
         }
@@ -552,9 +608,9 @@
     <section id="home" class="hero">
         <div class="container">
             <h1>Shalini S</h1>
-            <p>Full Stack Engineering Senior Analyst</p>
+            <p>Senior Full Stack and Generative AI Engineer</p>
             <p style="font-size: 1.125rem; max-width: 600px; margin: 0 auto 2rem;">
-                Results-driven Full Stack Engineer with 4+ years of experience building scalable applications with React, Node.js, and AWS
+                5+ years building enterprise platforms on AWS. I take AI assistants and agents from design to production, and lead the teams that ship them.
             </p>
             
             <div class="hero-buttons">
@@ -592,21 +648,20 @@
             <h2 class="section-title">About Me</h2>
             <div class="card">
                 <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: 1.5rem;">
-                    I'm a passionate Full Stack Engineer with over 4 years of experience in building end-to-end applications. 
-                    My expertise spans across modern web technologies, with a primary focus on React.js, Angular, Node.js, and AWS cloud services.
+                    I'm a backend-leaning full stack engineer with 5+ years of experience in enterprise delivery.
+                    My work covers serverless architecture on AWS, identity and security, and generative AI with Amazon Bedrock.
                 </p>
                 <p style="font-size: 1.125rem; line-height: 1.8; margin-bottom: 2rem;">
-                    Currently working at Accenture on GenWizard University, a large-scale training platform serving lakhs of users. 
-                    I've successfully led critical initiatives including B2C integration and developed scalable serverless architectures processing millions of records.
+                    At Accenture I run a portfolio of enterprise applications in parallel, including a learning platform serving 324K+ users.
+                    I led the B2C identity integration for 100,000+ external users, built an enterprise AI assistant as the sole engineer,
+                    and lead a team of 12-15 across design, development and testing.
                 </p>
-                
+
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
                     <div>
                         <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Education</h3>
                         <div style="display: flex; gap: 0.75rem;">
-                            <svg class="icon" viewBox="0 0 24 24" style="color: var(--secondary-color); flex-shrink: 0;">
-                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2v-5"/>
-                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24" style="color: var(--secondary-color); flex-shrink: 0;"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2v-5"/></svg>
                             <div>
                                 <p style="font-weight: 500;">B.Tech Information Technology</p>
                                 <p style="font-size: 0.875rem; color: var(--gray-600);">SRM Valliammai Engineering College</p>
@@ -615,16 +670,15 @@
                         </div>
                     </div>
                     <div>
-                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Certification</h3>
-                        <div style="display: flex; gap: 0.75rem;">
-                            <svg class="icon" viewBox="0 0 24 24" style="color: var(--secondary-color); flex-shrink: 0;">
-                                <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                            </svg>
-                            <div>
-                                <p style="font-weight: 500;">Atlassian Agile Project Management</p>
-                                <p style="font-size: 0.875rem; color: var(--gray-600);">Professional Certification</p>
-                            </div>
-                        </div>
+                        <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Certifications</h3>
+                        <ul class="cert-list">
+                            <li>AWS Certified Cloud Practitioner</li>
+                            <li>Generative AI Practitioner</li>
+                            <li>Reinvention with Agentic AI (Accenture)</li>
+                            <li>ServiceNow Agentic AI Executive Micro-Certification</li>
+                            <li>Anthropic AI Fluency</li>
+                            <li>Atlassian Agile Project Management</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -637,37 +691,57 @@
             <h2 class="section-title">Technical Skills</h2>
             <div class="skills-grid">
                 <div class="card skill-category">
-                    <h3>Frontend Development</h3>
+                    <h3>Generative AI</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Amazon Bedrock (Agents, Knowledge Bases, Guardrails)</span>
+                        <span class="skill-tag">Amazon Rekognition</span>
+                        <span class="skill-tag">RAG</span>
+                        <span class="skill-tag">AI agents</span>
+                        <span class="skill-tag">Prompt and context engineering</span>
+                        <span class="skill-tag">OpenAI API</span>
+                        <span class="skill-tag">Vector databases</span>
+                    </div>
+                </div>
+
+                <div class="card skill-category">
+                    <h3>Backend and Security</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
                         <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">SAML</span>
+                        <span class="skill-tag">RBAC</span>
+                    </div>
+                </div>
+
+                <div class="card skill-category">
+                    <h3>AWS Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Lambda</span>
+                        <span class="skill-tag">Step Functions</span>
+                        <span class="skill-tag">DynamoDB</span>
+                        <span class="skill-tag">S3</span>
+                        <span class="skill-tag">Cognito</span>
+                        <span class="skill-tag">ECS</span>
+                        <span class="skill-tag">CloudFront</span>
+                        <span class="skill-tag">CloudWatch</span>
+                        <span class="skill-tag">VPC endpoints</span>
+                        <span class="skill-tag">Secrets Manager</span>
+                    </div>
+                </div>
+
+                <div class="card skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
                         <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Next.js</span>
                         <span class="skill-tag">Angular</span>
                         <span class="skill-tag">HTML5</span>
                         <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">Next.js</span>
-                    </div>
-                </div>
-
-                <div class="card skill-category">
-                    <h3>Backend Development</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">RESTful APIs</span>
-                        <span class="skill-tag">Express.js</span>
-                    </div>
-                </div>
-
-                <div class="card skill-category">
-                    <h3>Cloud Platforms</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">AWS Lambda</span>
-                        <span class="skill-tag">S3</span>
-                        <span class="skill-tag">CloudFront</span>
-                        <span class="skill-tag">EC2</span>
-                        <span class="skill-tag">Cognito</span>
-                        <span class="skill-tag">DynamoDB</span>
-                        <span class="skill-tag">CloudWatch</span>
+                        <span class="skill-tag">Tailwind CSS</span>
                     </div>
                 </div>
 
@@ -681,21 +755,25 @@
                 </div>
 
                 <div class="card skill-category">
-                    <h3>DevOps & Tools</h3>
+                    <h3>DevOps, Delivery and AI Tools</h3>
                     <div class="skill-tags">
+                        <span class="skill-tag">Azure DevOps CI/CD</span>
                         <span class="skill-tag">Docker</span>
                         <span class="skill-tag">Git</span>
-                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">GitHub Copilot</span>
+                        <span class="skill-tag">Claude</span>
+                        <span class="skill-tag">Amazon Q</span>
+                        <span class="skill-tag">Kiro</span>
+                        <span class="skill-tag">Jira automation</span>
                         <span class="skill-tag">Postman</span>
-                        <span class="skill-tag">VS Code</span>
                     </div>
                 </div>
 
                 <div class="card skill-category">
                     <h3>Databases</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">MongoDB</span>
                         <span class="skill-tag">DynamoDB</span>
+                        <span class="skill-tag">MongoDB</span>
                     </div>
                 </div>
             </div>
@@ -709,44 +787,40 @@
             <div class="card experience-item">
                 <div class="experience-header">
                     <div class="experience-icon">
-                        <svg class="icon" viewBox="0 0 24 24">
-                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
-                        </svg>
+                        <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
                     </div>
                     <div class="experience-content">
                         <h3>Full Stack Engineering Senior Analyst</h3>
-                        <p class="company">Accenture - GenWizard University</p>
+                        <p class="company">Accenture, Chennai</p>
                         <p class="period">June 2024 – Present</p>
                     </div>
                 </div>
                 <ul class="experience-list">
-                    <li>Developed a large-scale training platform serving lakhs of users using React.js, Next.js, and AWS</li>
-                    <li>Designed scalable serverless architecture processing 5 million+ records with AWS Lambda</li>
-                    <li>Led B2C integration initiative with SAML protocol and AWS Cognito</li>
-                    <li>Created dashboards for admins and leadership to gain insights into courses</li>
-                    <li>Acted as team POC and took ownership during team lead's absence</li>
+                    <li>Sole engineer on an enterprise PMO AI assistant: built Amazon Bedrock agents, knowledge bases and guardrails, and owned it end to end across dev, UAT and production.</li>
+                    <li>Architected and delivered an end-to-end generative AI pipeline for a client as sole developer and client point of contact.</li>
+                    <li>Led the B2C identity initiative (SAML, AWS Cognito), extending platform access to 100,000+ external users on a platform serving 324K+ learners.</li>
+                    <li>Engineered serverless processing on AWS Lambda for 5M+ records, reducing processing time by 60%.</li>
+                    <li>Led a team of 12-15 across design, development and testing as developer and Scrum Master, sustaining 95% on-time releases.</li>
+                    <li>Owned releases for every application in a parallel portfolio and presented progress to senior stakeholders in weekly showcase calls.</li>
                 </ul>
             </div>
 
             <div class="card experience-item">
                 <div class="experience-header">
                     <div class="experience-icon">
-                        <svg class="icon" viewBox="0 0 24 24">
-                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
-                        </svg>
+                        <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
                     </div>
                     <div class="experience-content">
-                        <h3>Full Stack Engineering Senior Analyst / Application Development Analyst</h3>
-                        <p class="company">Accenture - StormSeer</p>
+                        <h3>Full Stack Analyst</h3>
+                        <p class="company">Accenture, Chennai</p>
                         <p class="period">April 2021 – June 2024</p>
                     </div>
                 </div>
                 <ul class="experience-list">
-                    <li>Built downtime prediction application ensuring high availability and performance</li>
-                    <li>Created data visualization solutions using D3.js for enhanced analytics</li>
-                    <li>Implemented MFA authentication using QR Code/Secret Key for Google Authenticator</li>
-                    <li>Managed Docker-based deployments for 2 clients</li>
-                    <li>Contributed to client's success by early prediction of server outages</li>
+                    <li>Built a downtime prediction application (Angular, TypeScript, MongoDB) used by 2 clients for early detection of server outages.</li>
+                    <li>Created 10+ D3.js visualizations and an incident dashboard for analytics.</li>
+                    <li>Implemented multi-factor authentication for 1,000+ users and managed Docker-based releases with 99% uptime.</li>
+                    <li>Improved file upload performance by 45% through benchmark-driven optimization.</li>
                 </ul>
             </div>
         </div>
@@ -756,20 +830,150 @@
     <section id="projects">
         <div class="container">
             <h2 class="section-title">Projects</h2>
+            <h3 class="sub-title">Case studies: engineering</h3>
+            <p style="margin-bottom: 1.5rem; color: var(--gray-600);">Client and employer code is confidential, so these describe the problem, my role and the design.</p>
+            <div class="cases-grid">
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>PMO AI Assistant</h3>
+                            <p class="project-tech">Amazon Bedrock, Lambda, DynamoDB, Cognito</p>
+                        </div>
+                    </div>
+                    <p>Enterprise AI assistant for a PMO team, designed, built and run by me as the only engineer.</p>
+                    <ul class="project-features">
+                        <li>5+ Bedrock agents for release and sprint workflows</li>
+                        <li>Retrieval tuning: chunking, aliasing, query optimization</li>
+                        <li>Guardrails, authentication and knowledge-base sync before each release</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>Ticket-to-Insight AI Pipeline</h3>
+                            <p class="project-tech">Amazon Bedrock, Step Functions, Jira</p>
+                        </div>
+                    </div>
+                    <p>Client pipeline that turns ticket data into validated use cases and insights.</p>
+                    <ul class="project-features">
+                        <li>Step Functions orchestration with duplicate detection</li>
+                        <li>Approval workflow and SLA-based escalation</li>
+                        <li>Insights dashboard and automatic Jira ticket creation</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>B2C Identity Integration</h3>
+                            <p class="project-tech">SAML, AWS Cognito</p>
+                        </div>
+                    </div>
+                    <p>Opened an enterprise learning platform to external users through federated sign-in.</p>
+                    <ul class="project-features">
+                        <li>100,000+ external users</li>
+                        <li>Platform serving 324K+ learners</li>
+                        <li>Special Recognition award</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>Serverless Data Processing</h3>
+                            <p class="project-tech">AWS Lambda, DynamoDB, S3</p>
+                        </div>
+                    </div>
+                    <p>Serverless processing of training records for a platform serving 324K+ users.</p>
+                    <ul class="project-features">
+                        <li>5M+ records processed</li>
+                        <li>Processing time reduced by 60%</li>
+                        <li>Built to scale without managing servers</li>
+                    </ul>
+                </div>
+            </div>
+            <h3 class="sub-title">Case studies: leadership and delivery</h3>
+            <div class="cases-grid cases-3">
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>Leading a Team of 12-15</h3>
+                            <p class="project-tech">Scrum, Jira, Agile</p>
+                        </div>
+                    </div>
+                    <p>Led a cross-functional team of developers, designers and testers across India, the Philippines and Sydney.</p>
+                    <ul class="project-features">
+                        <li>Scrum Master alongside hands-on development</li>
+                        <li>Code reviews, release tracking and production support</li>
+                        <li>Mentoring and knowledge-transfer sessions to reduce single-person dependencies</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>Release Management Across a Portfolio</h3>
+                            <p class="project-tech">Azure DevOps, Docker, ECS, CloudFront</p>
+                        </div>
+                    </div>
+                    <p>Owned releases for every application in a portfolio of enterprise platforms run in parallel.</p>
+                    <ul class="project-features">
+                        <li>95% on-time delivery across dev, UAT and production</li>
+                        <li>Learning platform, company-wide platform, leadership apps and the PMO AI assistant</li>
+                        <li>Weekly showcase calls with senior stakeholders</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <div>
+                            <h3>Client Delivery as Sole Developer</h3>
+                            <p class="project-tech">Node.js, React, AWS, SSO</p>
+                        </div>
+                    </div>
+                    <p>Delivered two client applications as sole developer and client point of contact.</p>
+                    <ul class="project-features">
+                        <li>Kickoff through scope alignment to milestone delivery</li>
+                        <li>Single sign-on, role-based access, dashboards and exports</li>
+                        <li>Delivered on tight deadlines</li>
+                    </ul>
+                </div>
+            </div>
+            <h3 class="sub-title">Personal projects</h3>
             <div class="projects-grid">
                 <div class="card">
                     <div class="project-header">
                         <div class="project-icon">
-                            <svg class="icon" viewBox="0 0 24 24">
-                                <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
-                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                         </div>
                         <div>
                             <h3>Expense & Income Tracker</h3>
                             <p class="project-tech">React.js, Material UI</p>
                         </div>
                     </div>
-                    <p>Developed a full-featured expense tracking application with data visualization, CSV upload functionality, and category-wise trend analysis.</p>
+                    <p>Full-featured expense tracking application with data visualization, CSV upload and category-wise trend analysis.</p>
                     <ul class="project-features">
                         <li>User authentication</li>
                         <li>CSV data import</li>
@@ -781,16 +985,14 @@
                 <div class="card">
                     <div class="project-header">
                         <div class="project-icon">
-                            <svg class="icon" viewBox="0 0 24 24">
-                                <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
-                            </svg>
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                         </div>
                         <div>
                             <h3>Task Management System</h3>
                             <p class="project-tech">React, Node.js, MongoDB, TypeScript</p>
                         </div>
                     </div>
-                    <p>Built a full-stack task management application with Kanban board functionality and drag-and-drop features.</p>
+                    <p>Full-stack task management application with Kanban board and drag-and-drop.</p>
                     <ul class="project-features">
                         <li>Kanban board with drag-and-drop</li>
                         <li>RESTful API</li>
@@ -809,34 +1011,28 @@
             <div class="card">
                 <div class="awards-grid">
                     <div class="award-item">
-                        <svg class="icon award-icon" viewBox="0 0 24 24">
-                            <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                        </svg>
-                        <span>Best Team Member - August 2023</span>
+                        <svg class="icon award-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        <span>Star of the Month Award - September 2026</span>
                     </div>
                     <div class="award-item">
-                        <svg class="icon award-icon" viewBox="0 0 24 24">
-                            <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                        </svg>
-                        <span>Actively Innovate - August 2024</span>
+                        <svg class="icon award-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        <span>Act as True Partner Award - December 2024</span>
                     </div>
                     <div class="award-item">
-                        <svg class="icon award-icon" viewBox="0 0 24 24">
-                            <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                        </svg>
-                        <span>Act as a True Partner - December 2024</span>
+                        <svg class="icon award-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        <span>Actively Innovate Award - August 2024</span>
                     </div>
                     <div class="award-item">
-                        <svg class="icon award-icon" viewBox="0 0 24 24">
-                            <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                        </svg>
+                        <svg class="icon award-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        <span>Best Team Member Award - August 2023</span>
+                    </div>
+                    <div class="award-item">
+                        <svg class="icon award-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
                         <span>Delivery Excellence Team Award - July 2022</span>
                     </div>
                     <div class="award-item">
-                        <svg class="icon award-icon" viewBox="0 0 24 24">
-                            <circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
-                        </svg>
-                        <span>Recognized for B2C Initiative Success</span>
+                        <svg class="icon award-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        <span>Special Recognition for B2C Integration Initiative</span>
                     </div>
                 </div>
             </div>
@@ -848,7 +1044,7 @@
         <div class="container" style="text-align: center;">
             <h2 class="section-title">Get In Touch</h2>
             <p style="font-size: 1.25rem; margin-bottom: 2rem; color: var(--gray-600);">
-                I'm always open to discussing new opportunities and interesting projects. Feel free to reach out!
+                I'm open to senior and lead engineering roles. Feel free to reach out!
             </p>
             
             <div class="contact-buttons">
@@ -867,12 +1063,12 @@
             </div>
 
             <div style="display: flex; justify-content: center; gap: 2rem; margin-top: 2rem;">
-                <a href="https://linkedin.com/in/shalini" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--primary-color);">
+                <a href="https://www.linkedin.com/in/shalini-s-492120157/" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--primary-color);">
                     <svg class="icon-sm" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                     LinkedIn
                     <svg class="icon-sm" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                 </a>
-                <a href="https://github.com/shalini" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--gray-600);">
+                <a href="https://github.com/Shalini7890" target="_blank" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; color: var(--gray-600);">
                     <svg class="icon-sm" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
                     GitHub
                     <svg class="icon-sm" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
@@ -883,10 +1079,12 @@
 
     <!-- Footer -->
     <footer>
-        <p>© 2024 Shalini S. All rights reserved.</p>
+        <p>© <span id="year">2026</span> Shalini S. All rights reserved.</p>
     </footer>
 
     <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
         // Theme toggle
         function toggleTheme() {
             document.body.classList.toggle('dark');
